@@ -1,0 +1,11 @@
+/data
+yolov8m.pt
+__pycache__/
+.env
+.ipynb_checkpoints
+logs/
+*.log
+weights
+*.weights
+runs/
+outputs/

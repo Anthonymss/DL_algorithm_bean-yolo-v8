@@ -1,0 +1,7 @@
+
+train: C:/Users/Anthony_mss/Desktop/DL_V3/data/raw/train/images
+val: C:/Users/Anthony_mss/Desktop/DL_V3/data/raw/valid/images
+test: C:/Users/Anthony_mss/Desktop/DL_V3/data/raw/test/images
+
+nc: 3
+names: ['bean_healthy', 'bean_rust', 'bean_insect']
